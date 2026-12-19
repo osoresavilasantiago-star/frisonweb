@@ -1,0 +1,1 @@
+import{t as e}from"./ProductCard-BiOlstTb.js";import{R as t}from"./index-duFPu4Hh.js";var n=t();function r({products:t,priorityCount:r=0,heading:i}){return n.jsx(`ul`,{className:`grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-y-14`,children:t.map((t,a)=>n.jsx(`li`,{children:n.jsx(e,{product:t,priority:a<r,heading:i})},t.slug))})}export{r as t};

@@ -1,0 +1,1 @@
+import{R as e}from"./index-duFPu4Hh.js";var t=e();function n({children:e,text:n}){return t.jsxs(`div`,{className:`pb-8 pt-10 sm:pb-12 sm:pt-16`,children:[t.jsx(`h1`,{className:`titulo text-3xl leading-tight sm:text-4xl lg:text-5xl`,children:e}),n&&t.jsx(`p`,{className:`mt-4 max-w-prose text-base text-suave`,children:n})]})}export{n as t};
